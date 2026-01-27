@@ -6,7 +6,6 @@
   <title>Aman — Freelancer Portfolio</title>
   <meta name="description" content="Aman — Freelancer Front-End Developer. Services, portfolio and contact." />
 
-  <!-- Tailwind CDN (quick setup) -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -24,21 +23,20 @@
     }
   </script>
 
-  <!-- Google font -->
-  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"> -->
+
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style>
     :root { --glass: rgba(255,255,255,0.04); }
     html,body { font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
-    /* subtle gradient underline for headings */
+ 
     .accent-underline { background: linear-gradient(90deg, rgba(255,176,0,0.25), rgba(255,176,0,0.05)); }
-    /* focus-visible better contrast */
-    a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid rgba(255,176,0,0.18); outline-offset: 2px; }
-  </style>
+ 
+  a:focus, button:focus, input:focus, textarea:focus { outline: 3px solid rgba(255,176,0,0.18); outline-offset: 2px; }
+</style>
 </head>
 <body class="bg-dark text-gray-100 leading-relaxed">
 
-  <!-- NAV -->
+
   <header class="fixed w-full z-40 top-0 left-0">
     <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between backdrop-blur-md bg-[color:rgba(6,10,20,0.6)] rounded-b-md">
       <a href="#home" class="text-xl font-bold text-brand">Aman<span class="text-white">.developer</span></a>
@@ -60,7 +58,7 @@
       </div>
     </div>
 
-    <!-- Mobile menu -->
+
     <div id="mobileMenu" class="md:hidden hidden bg-[color:rgba(6,10,20,0.85)]">
       <div class="px-6 pt-4 pb-6 flex flex-col gap-4">
         <a href="#home" class="block py-2 px-3 rounded hover:bg-[color:rgba(255,255,255,0.02)]">Home</a>
@@ -73,7 +71,6 @@
     </div>
   </header>
 
-  <!-- HERO -->
   <main class="pt-28">
     <section id="home" class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
       <div class="md:col-span-7 space-y-6">
@@ -115,7 +112,7 @@
       </div>
     </section>
 
-    <!-- SERVICES -->
+
     <section id="services" class="max-w-6xl mx-auto px-6 py-12">
       <div class="text-center mb-8">
         <h2 class="text-3xl font-bold text-white">Services I Offer</h2>
@@ -149,7 +146,7 @@
       </div>
     </section>
 
-    <!-- PORTFOLIO -->
+
     <section id="portfolio" class="max-w-6xl mx-auto px-6 py-12">
       <div class="flex items-center justify-between mb-8">
         <div>
@@ -160,7 +157,7 @@
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Project 1 -->
+
         <div class="group bg-[color:rgba(255,255,255,0.02)] rounded-xl overflow-hidden border border-[rgba(255,255,255,0.02)] shadow-soft-lg">
           <img src="./saas-landing-page.jpg" alt="Project 1" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
           <div class="p-5">
@@ -174,7 +171,7 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
+
         <div class="group bg-[color:rgba(255,255,255,0.02)] rounded-xl overflow-hidden border border-[rgba(255,255,255,0.02)] shadow-soft-lg">
           <img src="./E‑commerce UI.jpg" alt="Project 2" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
           <div class="p-5">
@@ -187,7 +184,7 @@
           </div>
         </div>
 
-        <!-- Project 3 -->
+
         <div class="group bg-[color:rgba(255,255,255,0.02)] rounded-xl overflow-hidden border border-[rgba(255,255,255,0.02)] shadow-soft-lg">
           <img src="./Interactive Dashboard.jpg" alt="Project 3" class="w-full h-48 object-cover transition-transform group-hover:scale-105" />
           <div class="p-5">
@@ -203,7 +200,7 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
+
     <section id="about" class="max-w-6xl mx-auto px-6 py-12">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
         <div class="md:col-span-1">
@@ -234,7 +231,7 @@
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
+
     <section id="testimonials" class="max-w-6xl mx-auto px-6 py-12">
       <div class="text-center mb-8">
         <h2 class="text-3xl font-bold">Client Testimonials</h2>
@@ -261,7 +258,7 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
+
     <section id="contact" class="max-w-6xl mx-auto px-6 py-12">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <div>
@@ -311,16 +308,16 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
+
     <footer class="mt-12 border-t border-[rgba(255,255,255,0.03)] bg-[color:rgba(6,10,20,0.6)]">
       <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
         <div class="flex items-center gap-4">
           <a href="#home" class="font-bold text-brand">Aman<span class="text-white">.developer</span></a>
-          <!-- <p class="text-sm text-gray-400">© 2025 Aman. All rights reserved.</p> -->
+
         </div>
 
         <div class="flex gap-4 items-center">
-          <!-- <a href="#" aria-label="twitter" class="text-gray-400 hover:text-brand">Twitter</a> -->
+
           <a href="https://github.com/Aman-Farhan" target="_blank" aria-label="github" class="text-gray-400 hover:text-brand">GitHub</a>
           <a href="https://www.linkedin.com/in/aman-farhan-65a08838a/" target="_blank" aria-label="linkedin" class="text-gray-400 hover:text-brand">LinkedIn</a>
         </div>
@@ -329,23 +326,23 @@
 
   </main>
 
-  <!-- SCRIPTS: menu, smooth scroll, form handling -->
+
   <script>
-    // Mobile menu toggle
-    const menuBtn = document.getElementById('menuBtn');
+
+const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
     const menuOpen = document.getElementById('menuOpen');
     const menuClose = document.getElementById('menuClose');
 
     menuBtn.addEventListener('click', () => {
       const open = mobileMenu.classList.toggle('hidden');
-      // toggle icons
+
       menuOpen.classList.toggle('hidden');
       menuClose.classList.toggle('hidden');
-      // if menuOpen hidden means menu is open; ensure state consistent
+
     });
 
-    // Smooth scroll for internal links
+
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       anchor.addEventListener('click', function (e) {
         const href = this.getAttribute('href');
@@ -354,7 +351,7 @@
           const el = document.querySelector(href);
           if (el) {
             el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            // close mobile menu if open
+
             if (!mobileMenu.classList.contains('hidden')) {
               mobileMenu.classList.add('hidden');
               menuOpen.classList.remove('hidden');
@@ -365,7 +362,7 @@
       });
     });
 
-    // Basic contact form handling (client-side only)
+
     function handleSubmit(e) {
       e.preventDefault();
       const form = e.target;
@@ -379,7 +376,7 @@
         return false;
       }
 
-      // Simulate send — in a real site connect to Firebase / Netlify functions / Email API
+
       formMsg.textContent = 'Sending...';
       setTimeout(() => {
         formMsg.textContent = 'Thanks! I will reply soon.';
@@ -389,7 +386,7 @@
       return false;
     }
 
-    // small reveal on scroll
+
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) entry.target.classList.add('translate-y-0','opacity-100');
